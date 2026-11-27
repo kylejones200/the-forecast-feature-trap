@@ -28,7 +28,7 @@ The models collapsed. On the Morocco design matrix, the condition number blew up
 
 We assume more features improve a model. That assumption fails in time series. Two problems show up.
 
-The first is temporal discontinuity. Train and test features used different time origins. The model saw two timelines. It tried to fit both. It failed. womp womp.
+The first is temporal discontinuity. Train and test features used different time origins. The model saw two timelines. It tried to fit both. It failed.
 
 The second is multicollinearity. The enriched features moved together. The design matrix became unstable. The model fit noise instead of signal.
 

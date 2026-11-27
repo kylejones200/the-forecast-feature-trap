@@ -11,10 +11,6 @@ Paste from [`ARTICLE.md`](ARTICLE.md). Browser session here was signed out, so t
 5. Link the companion: https://github.com/kylejones200/the-forecast-feature-trap
 6. Swap the hero/infographic for `figures/feature-trap.png` (now shows −1.4652 and the ablation note).
 
-## Tone
-
-`womp womp` is optional — keep or cut.
-
 ## Figures to upload
 
 - `figures/feature-trap.png` — summary infographic

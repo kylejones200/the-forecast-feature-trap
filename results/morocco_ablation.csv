@@ -1,0 +1,4 @@
+scenario,r2,rmse,mae,kernel,condition_number
+broken_arange,-0.12037277596135021,58.35369246820897,31.24731950760509,"RBF(length_scale=0.446) + Matern(length_scale=0.0465, nu=1.5) + WhiteKernel(noise_level=0.208)",1.0
+aligned_weekly_yearly,-0.02021804581944875,55.68440316503065,28.189126022653554,"RBF(length_scale=2.57) + Matern(length_scale=0.174, nu=1.5) + WhiteKernel(noise_level=1e-05)",1.1895143670839239
+aligned_seasonal_plus_exog,-0.093541949937886,57.65072756393618,29.120918582435674,"RBF(length_scale=10) + Matern(length_scale=3.15, nu=1.5) + WhiteKernel(noise_level=0.278)",3.2686677204330188e+16

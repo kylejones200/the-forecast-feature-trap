@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 880" font-family="'Iowan Old Style','Palatino','Georgia',serif" width="1400" height="880">
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#c9c6bb" stroke-width="2"/></pattern></defs>
+<rect width="1400" height="880" fill="#fcfcf9"/>
+<text x="120.0" y="64.0" font-size="11.5" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="2.6">TIME SERIES FORECASTING &#183; ELECTRIC LOAD</text>
+<text x="120.0" y="104.0" font-size="31" fill="#1c1b17" text-anchor="start">The forecast broke in the feature layer, not the model</text>
+<text x="120.0" y="134.0" font-size="14.5" fill="#56544c" text-anchor="start" font-style="italic">Adding exogenous features collapsed both datasets. Fewer, cleaner features brought the baseline back.</text>
+<text x="120.0" y="190.0" font-size="11" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="1.8">U.S. MONTHLY GENERATION &#183; GAUSSIAN PROCESS &#183; R&#178;</text>
+<line x1="150" y1="470.0" x2="600" y2="470.0" stroke="#e4e2d8" stroke-width="0.8"/>
+<text x="140.0" y="474.0" font-size="11" fill="#8b8880" text-anchor="end">&#8722;1.5</text>
+<line x1="150" y1="424.0" x2="600" y2="424.0" stroke="#e4e2d8" stroke-width="0.8"/>
+<text x="140.0" y="428.0" font-size="11" fill="#8b8880" text-anchor="end">&#8722;1</text>
+<line x1="150" y1="378.0" x2="600" y2="378.0" stroke="#e4e2d8" stroke-width="0.8"/>
+<text x="140.0" y="382.0" font-size="11" fill="#8b8880" text-anchor="end">&#8722;0.5</text>
+<line x1="150" y1="332.0" x2="600" y2="332.0" stroke="#8b8880" stroke-width="1.1"/>
+<text x="140.0" y="336.0" font-size="11" fill="#8b8880" text-anchor="end">0</text>
+<line x1="150" y1="286.0" x2="600" y2="286.0" stroke="#e4e2d8" stroke-width="0.8"/>
+<text x="140.0" y="290.0" font-size="11" fill="#8b8880" text-anchor="end">0.5</text>
+<line x1="150" y1="240.0" x2="600" y2="240.0" stroke="#e4e2d8" stroke-width="0.8"/>
+<text x="140.0" y="244.0" font-size="11" fill="#8b8880" text-anchor="end">1</text>
+<rect x="210" y="332.0" width="130" height="134.8" fill="#8b8880"/>
+<text x="275.0" y="484.8" font-size="15" fill="#1c1b17" text-anchor="middle" font-weight="600">-1.4652</text>
+<text x="275.0" y="492.0" font-size="12" fill="#56544c" text-anchor="middle" font-style="italic">broken timeline</text>
+<text x="275.0" y="508.0" font-size="11.5" fill="#8b8880" text-anchor="middle" font-style="italic">trend only, separate origins</text>
+<rect x="410" y="269.4" width="130" height="62.6" fill="#2a78d6"/>
+<text x="475.0" y="257.4" font-size="17" fill="#2a78d6" text-anchor="middle" font-weight="600">0.6802</text>
+<text x="475.0" y="492.0" font-size="12" fill="#2a78d6" text-anchor="middle" font-style="italic">aligned + seasonal</text>
+<text x="475.0" y="508.0" font-size="11.5" fill="#8b8880" text-anchor="middle" font-style="italic">usable baseline</text>
+<rect x="120" y="560" width="480" height="92" fill="#efeee8"/>
+<text x="140.0" y="588.0" font-size="11" fill="#1c1b17" text-anchor="start" font-weight="600" letter-spacing="1.8">MOROCCO DAILY LOAD</text>
+<text x="140" y="626" font-size="26" fill="#1c1b17">cond &#8776; 10<tspan dy="-12" font-size="16">16</tspan></text>
+<text x="380.0" y="606.0" font-size="12.5" fill="#56544c" text-anchor="start" font-style="italic">exogenous design matrix;</text>
+<text x="380.0" y="624.0" font-size="12.5" fill="#56544c" text-anchor="start" font-style="italic">collinearity, not the model</text>
+<text x="380.0" y="642.0" font-size="12.5" fill="#8b8880" text-anchor="start" font-style="italic">(was printed as 1e14 on Medium)</text>
+<text x="690.0" y="190.0" font-size="11" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="1.8">WHY IT BROKE</text>
+<text x="690.0" y="222.0" font-size="15" fill="#1c1b17" text-anchor="start" font-weight="600">1  Two timelines</text>
+<text x="840.0" y="222.0" font-size="12.5" fill="#56544c" text-anchor="start" font-style="italic">train and test features used different time origins</text>
+<text x="690.0" y="266.0" font-size="12.5" fill="#8b8880" text-anchor="start" font-style="italic">broken</text>
+<line x1="800" y1="262" x2="1174.4" y2="262" stroke="#1c1b17" stroke-width="5"/>
+<line x1="1177.4" y1="262" x2="1320" y2="262" stroke="#8b8880" stroke-width="5"/>
+<text x="800.0" y="252.0" font-size="11" fill="#8b8880" text-anchor="start" font-family="'SF Mono','Menlo','Consolas',monospace">t = 0</text>
+<text x="1177.4" y="252.0" font-size="11" fill="#8b8880" text-anchor="start" font-family="'SF Mono','Menlo','Consolas',monospace">t = 0</text>
+<text x="1320.0" y="282.0" font-size="11" fill="#8b8880" text-anchor="end" font-style="italic">test</text>
+<text x="800.0" y="282.0" font-size="11" fill="#8b8880" text-anchor="start" font-style="italic">train</text>
+<text x="690.0" y="318.0" font-size="12.5" fill="#2a78d6" text-anchor="start" font-style="italic">fixed</text>
+<line x1="800" y1="314" x2="1174.4" y2="314" stroke="#1c1b17" stroke-width="5"/>
+<line x1="1177.4" y1="314" x2="1320" y2="314" stroke="#2a78d6" stroke-width="5"/>
+<text x="800.0" y="304.0" font-size="11" fill="#8b8880" text-anchor="start" font-family="'SF Mono','Menlo','Consolas',monospace">t = 0</text>
+<text x="1177.4" y="304.0" font-size="11" fill="#2a78d6" text-anchor="start" font-family="'SF Mono','Menlo','Consolas',monospace">t = N</text>
+<text x="1320.0" y="334.0" font-size="11" fill="#8b8880" text-anchor="end" font-style="italic">test</text>
+<text x="800.0" y="334.0" font-size="11" fill="#8b8880" text-anchor="start" font-style="italic">train</text>
+<text x="690.0" y="360.0" font-size="11.5" fill="#8b8880" text-anchor="start" font-style="italic">Schematic. When the test index restarts, the model reads the test period as the start of history.</text>
+<text x="690.0" y="404.0" font-size="15" fill="#1c1b17" text-anchor="start" font-weight="600">2  Collinear features</text>
+<text x="880.0" y="404.0" font-size="12.5" fill="#56544c" text-anchor="start" font-style="italic">enriched inputs moved together; the design matrix</text>
+<text x="880.0" y="422.0" font-size="12.5" fill="#56544c" text-anchor="start" font-style="italic">became unstable and the fit chased noise</text>
+<text x="690.0" y="476.0" font-size="11" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="1.8">ABLATION (ONE CHANGE AT A TIME)</text>
+<text x="690.0" y="508.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">align</text>
+<text x="764.0" y="508.0" font-size="14" fill="#1c1b17" text-anchor="start">timeline alone &#8594; still ~0 R&#178;</text>
+<text x="690.0" y="538.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">add</text>
+<text x="764.0" y="538.0" font-size="14" fill="#1c1b17" text-anchor="start">yearly cycle &#8594; ~0.57</text>
+<text x="690.0" y="568.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">add</text>
+<text x="764.0" y="568.0" font-size="14" fill="#1c1b17" text-anchor="start">month cycle &#8594; 0.6802; exog on top &#8594; ~0.65</text>
+<text x="690.0" y="606.0" font-size="12.5" fill="#8b8880" text-anchor="start" font-style="italic">Seasonality recovered the baseline. Exogenous features on the fixed timeline slightly hurt.</text>
+<text x="690.0" y="636.0" font-size="12.5" fill="#8b8880" text-anchor="start" font-style="italic">Still missed: sharp Morocco drops. The model stays near its seasonal mean.</text>
+<rect x="120" y="700" width="1220" height="56" fill="#e6f0fb"/>
+<text x="140.0" y="733.0" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="600" letter-spacing="1.8">THEN ADD FEATURES AS EXPERIMENTS</text>
+<text x="470.0" y="734.0" font-size="14" fill="#1c1b17" text-anchor="start">target + time index</text>
+<text x="622.4" y="734.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="644.4" y="734.0" font-size="14" fill="#1c1b17" text-anchor="start">add one feature</text>
+<text x="766.4" y="734.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="788.4" y="734.0" font-size="14" fill="#1c1b17" text-anchor="start">measure the change</text>
+<text x="933.2" y="734.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="955.2" y="734.0" font-size="14" fill="#1c1b17" text-anchor="start">error up? remove it</text>
+<line x1="120" y1="790" x2="1360" y2="790" stroke="#e4e2d8" stroke-width="1.2"/>
+<text x="120" y="816" font-size="11.5" fill="#56544c"><tspan font-weight="600" letter-spacing="1.5">METHOD</tspan><tspan dx="8">R&#178; values from the companion ablation (GaussianProcessRegressor, 80/20 split). Before = broken trend origins; after = aligned timeline + yearly + month cycles.</tspan></text>
+<text x="120" y="834" font-size="11.5" fill="#56544c">Morocco panel shows design-matrix condition number with exogenous features (~10&#185;&#8310;). Timeline panel is a schematic of separate train/test origins.</text>
+<text x="120" y="860" font-size="11.5" fill="#8b8880" font-style="italic">Companion: github.com/kylejones200/the-forecast-feature-trap &#8212; Kyle T. Jones</text>
+</svg>

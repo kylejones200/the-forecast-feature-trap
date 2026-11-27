@@ -1,0 +1,6 @@
+scenario,r2,rmse,mae,kernel,condition_number
+broken_trend_separate_origins,-1.465165453769945,60503.097364881476,49548.23646534473,"RBF(length_scale=0.0219) + Matern(length_scale=10, nu=1.5) + WhiteKernel(noise_level=0.12)",1.0
+aligned_trend_only,-0.05581278620434116,39595.70047508784,30995.441169355254,"RBF(length_scale=0.0219) + Matern(length_scale=10, nu=1.5) + WhiteKernel(noise_level=0.12)",1.0
+aligned_yearly,0.5728738986722306,25184.459091886605,19651.165666219753,"RBF(length_scale=1.85) + Matern(length_scale=1.82, nu=1.5) + WhiteKernel(noise_level=0.0686)",1.0221872065818722
+aligned_yearly_plus_month,0.6802033139936601,21791.722066125996,16963.590155789327,"RBF(length_scale=2.42) + Matern(length_scale=2.55, nu=1.5) + WhiteKernel(noise_level=0.0713)",237.60377510239985
+aligned_seasonal_plus_exog,0.6466954943022027,22904.94006955146,16433.137759843346,"RBF(length_scale=4.72) + Matern(length_scale=10, nu=1.5) + WhiteKernel(noise_level=0.0486)",482.917133983342
